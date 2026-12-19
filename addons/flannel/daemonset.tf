@@ -73,7 +73,7 @@ resource "kubernetes_daemonset" "flannel" {
 
         container {
           name  = "flannel"
-          image = "docker.io/flannel/flannel:v0.28.11"
+          image = "docker.io/flannel/flannel:v0.29.0"
           command = [
             "/opt/bin/flanneld",
             "--ip-masq",
